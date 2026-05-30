@@ -7,7 +7,7 @@ function App() {
 
   const getStudents = async () => {
     const res = await axios.get(
-      "http://localhost:5000/students"
+      "https://add-name-tfgu.onrender.com/students"
     );
 
     setStudents(res.data);
@@ -15,7 +15,7 @@ function App() {
 
   const saveStudent = async () => {
     await axios.post(
-      "http://localhost:5000/add",
+      "https://add-name-tfgu.onrender.com/add",
       { name }
     );
 
